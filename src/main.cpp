@@ -26,7 +26,7 @@ Scene scene;
 const u_int SCR_WIDTH = 960;
 const u_int SCR_HEIGHT = 660;
 
-const u_int FRAME_WIDTH = 320;
+const u_int FRAME_WIDTH = 620;
 const u_int FRAME_HEIGHT = 220;
 
 int winW = SCR_WIDTH;

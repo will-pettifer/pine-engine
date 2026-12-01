@@ -52,7 +52,7 @@ void AssetManager::Draw() {
       shader->setMat4("projection", projection);
       shader->setMat4("view", view);
 
-      shader->setInt("snapRes", 80);
+      shader->setInt("snapRes", 160);
 
       shader->setVec3("ambientLight", ambientLight);
       shader->setBool("dLight.enabled", directionalLight.has_value());

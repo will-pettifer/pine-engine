@@ -2,7 +2,7 @@
 out vec4 FragColor;
 
 noperspective in vec3 vertexColour;
-noperspective in vec2 TexCoords;
+in vec2 TexCoords;
 
 uniform sampler2D albedo;
 

@@ -31,7 +31,7 @@ uniform mat4 projection;
 uniform int snapRes;
 
 noperspective out vec3 vertexColour;
-noperspective out vec2 TexCoords;
+out vec2 TexCoords;
 
 
 void main()
